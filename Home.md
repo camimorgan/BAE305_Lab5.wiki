@@ -1,4 +1,30 @@
-Welcome to the BAE305_Lab5 wiki!
+# Laboratory Report for Lab 5 of BAE305 Spring 2026
 
+# Lab 5 – Let’s Switch: Transistors as Switches
 
- here
+By: Evie Hamilton and Cami Morgan
+
+Submitted March 2, 2026
+
+# Introduction
+
+# Materials
+
+# Methods
+
+Task: 
+
+Assembly: 
+
+Tests:
+
+# Results
+
+Task:
+
+# Discussion
+
+Discussion Question 1: 
+
+# Conclusion
+
