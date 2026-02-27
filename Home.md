@@ -174,10 +174,12 @@ Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.
 Our measured VCE is 0.015V which is much less than the max voltage drop of 1.2V. Since this voltage is very small and less than the saturation point at 1.2V, we can assume our transistor is in the saturation region. 
 
 Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
- 
+
+The voltage drop across the transistor with the motor in the fast setting is 0.272V. This is less than the voltage across the transistor in the circuit that drove the LED, which was 1.992V when the LED was at its brightest setting. This may be because   
 
 Discussion Question 4: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required? 
-  
+
+The current through the motor in the fast setting was 1958.2mA. This is much greater than the current through the LED at its brightest setting, which was 7.146mA. If a switch can only handle up to 200mA, it could support the LED but could not support the motor directly because the motor's current is larger than 200mA. Therefore, a transistor would be required to support this motor. 
 
 # Conclusion
 
