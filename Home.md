@@ -20,13 +20,108 @@ Tests:
 
 # Results
 
-Task: Measurements with LED directly connected to a switch
+**Table 1. Real Values of Our Resistors**
 
-Task: Measurements with LED driven by a transistor
+Nominal Resistor Values | Actual Resistor Values
+-- | --
+270Ω | 268.8Ω
+1kΩ | 0.982kΩ
+2.2Ω | 2.4Ω
 
-Task: Measurements with different brightnesses and currents of LED with a transistor
+Task: LED directly connected to a switch
 
-Task: Measurements with different speeds and currents of motor with transistor
+**Table 2. Measurements for LED Directly Connected to Switch**
+
+Test Point | Voltage (Switch On) | Voltage (Switch Off)
+-- | -- | --
+T1 | 5.179V | 5.232V
+T2 | 1.958V | 5.225V
+T3 | 0V | 5.103V
+  |   |  
+Component | Voltage Across (Switch On) | Voltage Across (Switch Off)
+R1 | 3.221V | 0V
+LED1 | 1.958V | 0.122V
+S1 | 0V | 5.103V
+  |   |  
+  | Current Through (Switch On) | Current Through (Switch Off)
+LED1 | 7.28mA | 0.454mA
+
+In our circuits, T1 is the voltage source, and T4 is at ground so its voltage is zero. Also, after comparing with other groups in our lab, we realized that different color LEDs have slightly different resistances, and therefore slightly different voltage drops. In this lab we used a yellow LED.
+
+Task: LED driven by a transistor
+
+![IMG_4906](https://github.com/user-attachments/assets/44e3ae5d-f633-4cc7-a4eb-a46ae0a37dd2)
+_Figure number._
+
+**Table 3. Measurements With LED Connected to Transistor**
+
+Test Point | Voltage (Switch On) | Voltage (Switch Off)
+-- | -- | --
+T1 | 4.963V | 5.016V
+T2 | 1.97V | 5.015V
+T3 (VCE) | 0.015V | 3.559V
+T5 (VBE) | 0.687V | 0.001V
+T6 | 4.874V | 0.001V
+  |   |  
+Component | Voltage Across (Switch On) | Voltage Across (Switch Off)
+R1 | 2.99V | 0.001V
+LED1 | 1.955V | 1.456V
+R2 | 4.187V | 0V
+S1 | 0.089V | 5.015V
+  |   |  
+  | Current Through (Switch On) | Current Through (Switch Off)
+LED1 (IC) | 7.273mA | 0mA
+R2 (IB) | 4.26mA | 0mA
+
+We noted that the voltage drop across the transistor (V<sub>CE</sub>) is 0.015V when the LED is on, which is when the switch is on. 
+
+Task: Different brightnesses and currents of LED with a transistor
+
+**Table 4. Controlling LED Current and using Transistor**
+
+Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED)
+-- | -- | -- | -- | --
+T1 | 5.001V | 5.001V | 4.996V | 4.979V
+T2 | 4.739V | 4.904V | 4.606V | 3.913V
+T3 (VCE) | 2.838V | 3.093V | 2.734V | 1.992V
+T5 (VBE) | 0.556V | 0.526V | 0.563V | 0.590V
+T6 | 0.484V | 0.519V | 0.573V | 0.631V
+  |   |   |   |  
+Component | Voltage Across (Dim LED) | Voltage Across (Midpoint 1) | Voltage Across (Midpoint 2) | Voltage Across (Bright LED)
+R1 | 0.262V | 0.097V | 0.39V | 1.066V
+LED1 | 1.901V | 1.811V | 1.872V | 1.921V
+R2 | 0.072V | 0.007V | 0.01V | 0.041V
+  |   |   |   |  
+  | Current Through (Dim LED) | Current Through (Midpoint 1) | Current Through (Midpoint 2) | Current Through (Bright LED)
+LED1 (IC) | 7.07mA | 6.74mA | 6.964mA | 7.146mA
+R2 (IB) | 0.073mA | 0.0071mA | 0.0102mA | 0.0418mA
+Gain (IC/IB) | 96.849 | 945.15 | 683.89 | 171.17
+
+The following tables depict the relationships of IB, IC, Gain, and VCE vs the voltage at T6 for our circuit controlling the LED with the transistor. 
+
+<img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/dc282375-0c01-45dd-8532-fc7397172e12" />
+
+_Figure number._
+
+<img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/1efc5897-8c35-45fc-bfe2-f61671b999c0" />
+
+_Figure number._
+
+<img width="723" height="435" alt="image" src="https://github.com/user-attachments/assets/a15ef7eb-bbdf-447e-a143-d2d7f7606a77" />
+
+_Figure number._
+
+<img width="721" height="437" alt="image" src="https://github.com/user-attachments/assets/ba0fdc43-0b96-40f1-9bce-5957b75338bc" />
+
+_Figure number._
+
+In this part, we had trouble with the potentiometer as we changed the current. Our circuit seemed finnicky because when we would get the LED to a certain brightness, sometimes the brightness would go in and out, and if any of the wires or components were touched or moved, the LED brightness would also change. This is probably why we don't get a clear trend for some of our measurements as we changed the brightness from low to high. 
+
+Task: Different speeds and currents of motor with transistor
+
+![IMG_4907](https://github.com/user-attachments/assets/d713909c-8b40-442d-a76f-ab60cdf131bf)
+
+_Figure number._
 
 # Discussion
 
