@@ -115,7 +115,7 @@ _Figure number._
 
 _Figure number._
 
-In this part, we had trouble with the potentiometer as we changed the current. Our circuit seemed finnicky because when we would get the LED to a certain brightness, sometimes the brightness would go in and out, and if any of the wires or components were touched or moved, the LED brightness would also change. This is probably why we don't get a clear trend for some of our measurements as we changed the brightness from low to high. 
+In this part, we had trouble with the potentiometer as we changed the current. Our circuit seemed finnicky because when we would get the LED to a certain brightness, sometimes the brightness would go in and out, and if any of the wires or components were touched or moved, the LED brightness would also change. This is probably why we don't get a clear trend for some of our measurements as we changed the brightness from low to high. However, there is still somewhat of a trend that we could see in these graphs if you look at what the majority of the points are doing. In the IB vs T6 graph, 3 out of 4 of the points show that as T6 increases, so does IB. In the IC vs T6 graph, the same is true. As T6 increases, so does IC. In the gain vs T6 graph, it shows that generally as T6 increases gain decreases. Lastly, for VCE vs T6, it generally shows that as T6 increases gain decreases.
 
 Task: Different speeds and currents of motor with transistor
 
@@ -123,9 +123,61 @@ Task: Different speeds and currents of motor with transistor
 
 _Figure number._
 
+**Table 5. Controlling Motor Current and Speed using a Transistor**
+
+Test Point | Voltage (Slow Motor) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast Motor)
+-- | -- | -- | -- | --
+T1 | 4.772V | 4.678V | 4.679V | 4.771V
+T2 | 4.686V | 4.522V | 4.443V | 4.587V
+T3 (VCE) | 0.321V | 0.582V | 0.243V | 0.272V
+T5 (VBE) | 0.880V | 0.876V | 0.842V | 0.855V
+T6 | 1.238V | 1.378V | 2.516V | 3.292V
+  |   |   |   |  
+Component | Voltage Across (Slow Motor) | Voltage Across (Midpoint 1) | Voltage Across (Midpoint 2) | Voltage Across (Fast Motor)
+R1 | 0.086V | 0.156V | 0.236V | 0.184V
+M1 | 4.365V | 3.94V | 4.2V | 4.308V
+R2 | 0.358V | 0.502V | 1.674V | 2.437V
+  |   |   |   |  
+  | Current Through (Slow Motor) | Current Through (Midpoint 1) | Current Through (Midpoint 2) | Current Through (Fast Motor)
+M1 (IC) | 1984.1mA | 1790.9mA | 1909.1mA | 1958.2mA
+R2 (IB) | 0.3646mA | 0.5112mA | 1.705mA | 2.482
+Gain (IC/IB) | 5441.85 | 3503.33 | 1119.71 | 788.96
+
+The following tables depict the relationships of IB, IC, Gain, and VCE vs the voltage at T6 for our circuit controlling the motor with the transistor.
+
+<img width="720" height="435" alt="image" src="https://github.com/user-attachments/assets/25480e2a-9fae-4702-bd14-1f189fdc9890" />
+
+_Figure number._
+
+<img width="723" height="439" alt="image" src="https://github.com/user-attachments/assets/c1f487b5-2e2e-4217-8c37-5ecc60f448b2" />
+
+_Figure number._
+
+<img width="723" height="438" alt="image" src="https://github.com/user-attachments/assets/7fd6b3a3-e117-4e59-80d4-02f902772f04" />
+
+_Figure number._
+
+<img width="721" height="437" alt="image" src="https://github.com/user-attachments/assets/ac359568-aa39-4a27-9c9e-015bd666d479" />
+
+_Figure number._
+
+Similar to the previous task with changing the brightness of the LED, we also had trouble changing the speed of the motor due to the same issues. Sometimes the motor would slow down or even stop if we moved the wires, and it was very tricky to try and get different speeds by turning the potentiometer with our finicky circuit. After analyzing our graphs, we could still see some general trends if we ignore the outlier points. For the IB vs T6 graph we could clearly see that as T6 increased, IB increased as well. For the graph IC vs T6 we see that generally as T6 increases, IC increases. For gain vs T6 we see that as T6 increases, gain decreases. For VCE vs T6 we see that as T6 increases, VCE generally decreases. Comparing these graphs to the graphs from the previous task, we see that the same trends occur. 
+
 # Discussion
 
-Discussion Question 1: 
+Discussion Question 1: How does the current through the LED compare between circuits 1 and 2? 
+
+The current through the LED in circuit 1 is slightly larger than the current through the LED in circuit 2, but they are almost the same. I think this is because of the small voltage drop that goes across the transistor that is in series with the LED in circuit 2, which lowers the voltage across the LED slightly and therefore slightly lowers the current.  
+
+Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region? 
+
+Our measured VCE is 0.015V which is much less than the max voltage drop of 1.2V. Since this voltage is very small and less than the saturation point at 1.2V, we can assume our transistor is in the saturation region. 
+
+Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
+ 
+
+Discussion Question 4: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required? 
+  
 
 # Conclusion
 
