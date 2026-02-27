@@ -175,7 +175,7 @@ Our measured VCE is 0.015V which is much less than the max voltage drop of 1.2V.
 
 Discussion Question 3: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED? 
 
-The voltage drop across the transistor with the motor in the fast setting is 0.272V. This is less than the voltage across the transistor in the circuit that drove the LED, which was 1.992V when the LED was at its brightest setting. This may be because the motor requires a larger current than the LED. This makes a larger base current in the transistor, which    
+The voltage drop across the transistor with the motor in the fast setting is 0.272V. This is less than the voltage across the transistor in the circuit that drove the LED, which was 1.992V when the LED was at its brightest setting. This may be because the motor requires a larger current than the LED. This makes a larger base current in the transistor, which makes a smaller VCE. 
 
 Discussion Question 4: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch can handle up to 200mA and 30V, could it support the motor directly or would the transistor switch be required? 
 
@@ -183,4 +183,4 @@ The current through the motor in the fast setting was 1958.2mA. This is much gre
 
 # Conclusion
 
-The main takeaways from this lab are how to use diodes and transistors, how to use motor and LED driving circuits, how to use a potentiometer to change and control the LED brightness and motor speed, and compare measured and calculated values across the various components in these circuits. 
+The main takeaways from this lab are how to use diodes and transistors, how to use motor and LED driving circuits, how to use a potentiometer to change and control the LED brightness and motor speed, and compare measured and calculated values across the various components in these circuits. We also learned that the wires from the sparkfun kit may not be the most reliable, and when doing this lab in the future it would probably be better to use the wires provided in class. 
