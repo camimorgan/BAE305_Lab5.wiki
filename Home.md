@@ -20,7 +20,13 @@ Tests:
 
 # Results
 
-Task:
+Task: Measurements with LED directly connected to a switch
+
+Task: Measurements with LED driven by a transistor
+
+Task: Measurements with different brightnesses and currents of LED with a transistor
+
+Task: Measurements with different speeds and currents of motor with transistor
 
 # Discussion
 
