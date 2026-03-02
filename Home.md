@@ -40,14 +40,6 @@ Assembly: We built the first circuit in the laboratory manual (Figure 3 in the l
 
 Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 within the Results section. We measured the voltages at each test point with respect to ground within the circuit. We also calculated the Voltage Across Values from the voltage values we just measured. These values are recorded in Table 2 within the Results section. 
 
-![IMG_1](https://github.com/user-attachments/assets/4dd3d6ff-0aa6-426c-9fb8-0fb92570d914)
-
-_Figure 1. Measuring resistance values of our resistors using a Digital Multimeter_
-
-![IMG_2](https://github.com/user-attachments/assets/ec9fce50-a601-4df3-a170-ceee3dbdb7c3)
-
-_Figure 2. Measuring the voltages at each test point of circuit 1 with the LED connected directly to a switch_
-
 Task: LED driven by a transistor
 
 Assembly: We built the second circuit in the laboratory manual (Figure 4 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch just like circuit 1, and in addition also includes a transistor and a 1kΩ resistor. Test Point 7 is connected to the 5VDC output, Test Point 1 is connected to the main output, and Test Point 4 is connected to ground.
@@ -90,6 +82,10 @@ Nominal Resistor Values | Actual Resistor Values
 1kΩ | 0.982kΩ
 2.2Ω | 2.4Ω
 
+![IMG_1](https://github.com/user-attachments/assets/4dd3d6ff-0aa6-426c-9fb8-0fb92570d914)
+
+_Figure 1. Measuring resistance values of our resistors using a Digital Multimeter_
+
 Task: LED directly connected to a switch
 
 **Table 2. Measurements for LED Directly Connected to Switch**
@@ -108,12 +104,16 @@ S1 | 0V | 5.103V
   | Current Through (Switch On) | Current Through (Switch Off)
 LED1 | 7.28mA | 0.454mA
 
+![IMG_2](https://github.com/user-attachments/assets/ec9fce50-a601-4df3-a170-ceee3dbdb7c3)
+
+_Figure 2. Measuring the voltages at each test point of circuit 1 with the LED connected directly to a switch_
+
 In our circuits, T1 is the voltage source, and T4 is at ground so its voltage is zero. Also, after comparing with other groups in our lab, we realized that different color LEDs have slightly different resistances, and therefore slightly different voltage drops. In this lab we used a yellow LED.
 
 Task: LED driven by a transistor
 
-![IMG_4906](https://github.com/user-attachments/assets/44e3ae5d-f633-4cc7-a4eb-a46ae0a37dd2)
-_Figure number._
+![IMG_3](https://github.com/user-attachments/assets/44e3ae5d-f633-4cc7-a4eb-a46ae0a37dd2)
+_Figure 3. description_
 
 **Table 3. Measurements With LED Connected to Transistor**
 
