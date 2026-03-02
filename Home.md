@@ -113,7 +113,8 @@ In our circuits, T1 is the voltage source, and T4 is at ground so its voltage is
 Task 2: LED driven by a transistor
 
 ![IMG_3](https://github.com/user-attachments/assets/44e3ae5d-f633-4cc7-a4eb-a46ae0a37dd2)
-_Figure 3. description_
+
+_Figure 3. Circuit 2 containing a yellow LED, a switch, a 270Ω resistor, a 1kΩ resistor, and a transistor_
 
 **Table 3. Measurements With LED Connected to Transistor**
 
