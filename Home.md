@@ -36,11 +36,13 @@ The purpose of this lab is to learn about diodes and transistors. To do this, we
 
 Task: LED directly connected to a switch
 
-Assembly: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 below. Then, we built the first circuit in the laboratory manual 
+Assembly: We built the first circuit in the laboratory manual (Figure 3 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch.
 
 (image here of us measuring the resistance values)
 
-Tests:
+(image here of the circuit we built and us measuring the voltages across each test point)
+
+Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 below. We measured the voltages at each test point within the circuit. We also calculated the Voltage Across Values from the measured voltages with respect to ground. These values are recorded in Table 2 below. 
 
 Task: LED driven by a transistor
 
