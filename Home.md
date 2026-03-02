@@ -142,7 +142,7 @@ Task 3: Different brightnesses and currents of LED with a transistor
 
 ![IMG_4](https://github.com/user-attachments/assets/9626ba84-cbdb-44be-8fad-39db9d8e841d)
 
-_Figure 4. description_
+_Figure 4. Circuit 3 containing a yellow LED, a transistor, a 270Ω resistor, a 1kΩ resistor, and a 1kΩ potentiometer_
 
 **Table 4. Controlling LED Current and using Transistor**
 
@@ -168,7 +168,7 @@ The following four graphs depict the relationships of IB, IC, Gain, and VCE vs t
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/dc282375-0c01-45dd-8532-fc7397172e12" />
 
-_Figure 5. description_
+_Figure 5. Graph of Blank vs. Blank_
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/1efc5897-8c35-45fc-bfe2-f61671b999c0" />
 
