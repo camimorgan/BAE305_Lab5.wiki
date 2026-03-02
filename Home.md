@@ -8,7 +8,29 @@ Submitted March 2, 2026
 
 # Introduction
 
+The purpose of this lab is to learn about diodes and transistors. To do this, we controlled the current running through an LED and a motor using a bipolar junction transistor (BJT) and a switch. We compared the results after putting the BJT into different operating modes. 
+
 # Materials
+
+• A Computer running Arduino IDE
+
+• A Digital Multimeter
+
+• A DC Power supply
+
+• Resistors: 2.2Ω, 270Ω, 1kΩ
+
+• A yellow LED
+
+• A sliding switch
+
+• An electric motor
+
+• A NTE 125 diode
+
+• A 1kΩ trimmer potentiometer
+
+• A TIP31C transistor
 
 # Methods
 
