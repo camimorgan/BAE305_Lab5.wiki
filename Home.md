@@ -168,19 +168,19 @@ The following four graphs depict the relationships of IB, IC, Gain, and VCE vs t
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/dc282375-0c01-45dd-8532-fc7397172e12" />
 
-_Figure 5. Graph of Blank vs. Blank_
+_Figure 5. Graph of IB vs T6_
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/1efc5897-8c35-45fc-bfe2-f61671b999c0" />
 
-_Figure 6. description_
+_Figure 6. Graph of IC vs T6_
 
 <img width="723" height="435" alt="image" src="https://github.com/user-attachments/assets/a15ef7eb-bbdf-447e-a143-d2d7f7606a77" />
 
-_Figure 7. description_
+_Figure 7. Graph of Gain vs T6_
 
 <img width="721" height="437" alt="image" src="https://github.com/user-attachments/assets/ba0fdc43-0b96-40f1-9bce-5957b75338bc" />
 
-_Figure 8. description_
+_Figure 8. Graph of VCE vs T6_
 
 In this part, we had trouble with the potentiometer as we changed the current. Our circuit seemed finnicky because when we would get the LED to a certain brightness, sometimes the brightness would go in and out, and if any of the wires or components were touched or moved, the LED brightness would also change. This is probably why we don't get a clear trend for some of our measurements as we changed the brightness from low to high. However, there is still somewhat of a trend that we could see in these graphs if you look at what the majority of the points are doing. In the IB vs T6 graph, 3 out of 4 of the points show that as T6 increases, so does IB. In the IC vs T6 graph, the same is true. As T6 increases, so does IC. In the gain vs T6 graph, it shows that generally as T6 increases gain decreases. Lastly, for VCE vs T6, it generally shows that as T6 increases gain decreases.
 
