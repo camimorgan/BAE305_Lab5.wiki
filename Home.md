@@ -159,7 +159,7 @@ LED1 (IC) | 7.07mA | 6.74mA | 6.964mA | 7.146mA
 R2 (IB) | 0.073mA | 0.0071mA | 0.0102mA | 0.0418mA
 Gain (IC/IB) | 96.849 | 945.15 | 683.89 | 171.17
 
-The following tables depict the relationships of IB, IC, Gain, and VCE vs the voltage at T6 for our circuit controlling the LED with the transistor. 
+The following four graphs depict the relationships of IB, IC, Gain, and VCE vs the voltage at T6 for our circuit controlling the LED with the transistor. 
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/dc282375-0c01-45dd-8532-fc7397172e12" />
 
@@ -205,7 +205,7 @@ M1 (IC) | 1984.1mA | 1790.9mA | 1909.1mA | 1958.2mA
 R2 (IB) | 0.3646mA | 0.5112mA | 1.705mA | 2.482
 Gain (IC/IB) | 5441.85 | 3503.33 | 1119.71 | 788.96
 
-The following tables depict the relationships of IB, IC, Gain, and VCE vs the voltage at T6 for our circuit controlling the motor with the transistor.
+The following four graphs depict the relationships of IB, IC, Gain, and VCE vs the voltage at T6 for our circuit controlling the motor with the transistor.
 
 <img width="720" height="435" alt="image" src="https://github.com/user-attachments/assets/25480e2a-9fae-4702-bd14-1f189fdc9890" />
 
