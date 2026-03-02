@@ -38,7 +38,7 @@ Task: LED directly connected to a switch
 
 Assembly: We built the first circuit in the laboratory manual (Figure 3 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch.
 
-Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 below. We measured the voltages at each test point within the circuit. We also calculated the Voltage Across Values from the measured voltages with respect to ground. These values are recorded in Table 2 below. 
+Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 within the Results section. We measured the voltages at each test point within the circuit. We also calculated the Voltage Across Values from the measured voltages with respect to ground. These values are recorded in Table 2 within the Results section. 
 
 ![IMG_1](https://github.com/user-attachments/assets/4dd3d6ff-0aa6-426c-9fb8-0fb92570d914)
 
@@ -50,7 +50,7 @@ _Figure 2. Measuring the voltages at each test point of circuit 1 with the LED c
 
 Task: LED driven by a transistor
 
-Assembly: 
+Assembly: We built the second circuit in the laboratory manual (Figure 4 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch just like circuit 1, and in addition also includes a transistor and a 1kΩ resistor.
 
 Tests:
 
