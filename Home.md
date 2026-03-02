@@ -8,7 +8,7 @@ Submitted March 2, 2026
 
 # Introduction
 
-The purpose of this lab is to learn about diodes and transistors. To do this, we controlled the current running through an LED and a motor using a bipolar junction transistor (BJT) and a switch. We compared the results after putting the BJT into different operating modes. 
+The purpose of this lab is to learn about diodes and transistors. To do this, we controlled the current running through an LED and a motor using a bipolar junction transistor (BJT) and a switch. We compared the results after putting the BJT into different operating modes. We built numerous different circuits to 
 
 # Materials
 
@@ -34,7 +34,25 @@ The purpose of this lab is to learn about diodes and transistors. To do this, we
 
 # Methods
 
-Task: 
+Task: LED directly connected to a switch
+
+Assembly: 
+
+Tests:
+
+Task: LED driven by a transistor
+
+Assembly: 
+
+Tests:
+
+Task: Different brightnesses and currents of LED with a transistor
+
+Assembly: 
+
+Tests:
+
+Task: Different speeds and currents of motor with transistor
 
 Assembly: 
 
