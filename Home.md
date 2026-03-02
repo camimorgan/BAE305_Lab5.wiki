@@ -12,25 +12,25 @@ The purpose of this lab is to learn about diodes and transistors. To do this, we
 
 # Materials
 
-• A Computer running Arduino IDE
+• Computer running Arduino IDE
 
-• A Digital Multimeter
+• Digital Multimeter
 
-• A DC Power supply
+• DC Power supply
 
 • Resistors: 2.2Ω, 270Ω, 1kΩ
 
-• A yellow LED
+• Yellow LED
 
-• A sliding switch
+• Sliding switch
 
-• An electric motor
+• Electric motor
 
-• A NTE 125 diode
+• NTE 125 diode
 
-• A 1kΩ trimmer potentiometer
+• 1kΩ trimmer potentiometer
 
-• A TIP31C transistor
+• TIP31C transistor
 
 # Methods
 
