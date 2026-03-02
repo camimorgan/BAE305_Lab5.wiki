@@ -36,7 +36,9 @@ The purpose of this lab is to learn about diodes and transistors. To do this, we
 
 Task: LED directly connected to a switch
 
-Assembly: 
+Assembly: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 below. Then, we built the first circuit in the laboratory manual 
+
+(image here of us measuring the resistance values)
 
 Tests:
 
