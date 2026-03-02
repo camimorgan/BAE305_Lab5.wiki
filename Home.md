@@ -50,27 +50,13 @@ Task 3: Different brightnesses and currents of LED with a transistor
 
 Assembly: We built the third circuit in the laboratory manual (Figure 5 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, a transistor and a 1kΩ resistor, just like circuit 2. This circuit is different from circuit 2 since we removed the switch and added a 1kΩ potentiometer. One end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
-Tests: First, we turned the potentiometer to make the LED as dim as we could get it to be without it turning off completely. We took the Dim LED measurements in the left column of Table 4 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Bright LED measurements on the right column of Table 4 in the Results section. This was obtained by turning the potentiometer to make the LED as bright as we could get it to be.  We hooked up a multimeter to Test Point 2 in the circuit to determine if the voltage was changing. This helped us identify the maximum and minimum points to use as endpoints for this task. Finally, we found two different midpoints between the Bright and Dim LED points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 4 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in ________
-
-put picture of circuit 3 in here (or results??)
-
-
-
-
-
+Tests: First, we turned the potentiometer to make the LED as dim as we could get it to be without it turning off completely. We took the Dim LED measurements in the left column of Table 4 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Bright LED measurements on the right column of Table 4 in the Results section. This was obtained by turning the potentiometer to make the LED as bright as we could get it to be.  We hooked up a multimeter to Test Point 2 in the circuit to determine if the voltage was changing. This helped us identify the maximum and minimum points to use as endpoints for this task. Finally, we found two different midpoints between the Bright and Dim LED points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 4 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in Figures 5-8 in the Results section.
 
 Task 4: Different speeds and currents of motor with transistor
 
 Assembly: We built the fourth circuit in the laboratory manual (Figure 6 in the lab manual). This circuit includes a 2.2Ω resistor, a 1kΩ resistor, a motor, a diode, a transistor and a 1kΩ potentiometer. Similar to the last circuit we made (circuit 3), one end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
-Tests: This task is designed to gather very similar data to the data from the previous task. Instead of changing the brightness of an LED, however, we changed the speed of a motor. We first we turned the potentiometer to make the motor go as fast as we could get it to go. We took the Fast Motor measurements in the right column of Table 5 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Slow Motor measurements on the left column of Table 5 in the Results section. This was obtained by turning the potentiometer to make the motor go as slow as it could go without stopping. We hooked up a multimeter to Test Point 2 in the circuit to determine if the voltage was changing. This helped us identify the maximum and minimum points to use as endpoints for this task. This task proved itself to be a challenge due to the sensitive and unreliable wires we used in our circuit. Finally, we found two different midpoints between the Slow and Fast Motor points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 5 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in ________
-
-
-
-(picture of the circuit??)
-
-
-
+Tests: This task is designed to gather very similar data to the data from the previous task. Instead of changing the brightness of an LED, however, we changed the speed of a motor. We first we turned the potentiometer to make the motor go as fast as we could get it to go. We took the Fast Motor measurements in the right column of Table 5 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Slow Motor measurements on the left column of Table 5 in the Results section. This was obtained by turning the potentiometer to make the motor go as slow as it could go without stopping. We hooked up a multimeter to Test Point 2 in the circuit to determine if the voltage was changing. This helped us identify the maximum and minimum points to use as endpoints for this task. This task proved itself to be a challenge due to the sensitive and unreliable wires we used in our circuit. Finally, we found two different midpoints between the Slow and Fast Motor points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 5 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in Figures 10-13 in the Results section.
 
 # Results
 
@@ -188,7 +174,7 @@ Task 4: Different speeds and currents of motor with transistor
 
 ![IMG_4907](https://github.com/user-attachments/assets/d713909c-8b40-442d-a76f-ab60cdf131bf)
 
-_Figure number._
+_Figure 9. Circuit 4 containing a 2.2Ω resistor, a 1kΩ resistor, a motor, a diode, a transistor, and a 1kΩ potentiometer_
 
 **Table 5. Controlling Motor Current and Speed using a Transistor**
 
@@ -214,19 +200,19 @@ The following four graphs depict the relationships of IB, IC, Gain, and VCE vs t
 
 <img width="720" height="435" alt="image" src="https://github.com/user-attachments/assets/25480e2a-9fae-4702-bd14-1f189fdc9890" />
 
-_Figure number._
+_Figure 10. Graph of IB vs T6_
 
 <img width="723" height="439" alt="image" src="https://github.com/user-attachments/assets/c1f487b5-2e2e-4217-8c37-5ecc60f448b2" />
 
-_Figure number._
+_Figure 11. Graph of IC vs T6_
 
 <img width="723" height="438" alt="image" src="https://github.com/user-attachments/assets/7fd6b3a3-e117-4e59-80d4-02f902772f04" />
 
-_Figure number._
+_Figure 12. Graph of Gain vs T6_
 
 <img width="721" height="437" alt="image" src="https://github.com/user-attachments/assets/ac359568-aa39-4a27-9c9e-015bd666d479" />
 
-_Figure number._
+_Figure 13. Graph of VCE vs T6_
 
 Similar to the previous task with changing the brightness of the LED, we also had trouble changing the speed of the motor due to the same issues. Sometimes the motor would slow down or even stop if we moved the wires, and it was very tricky to try and get different speeds by turning the potentiometer with our finicky circuit. After analyzing our graphs, we could still see some general trends if we ignore the outlier points. For the IB vs T6 graph we could clearly see that as T6 increased, IB increased as well. For the graph IC vs T6 we see that generally as T6 increases, IC increases. For gain vs T6 we see that as T6 increases, gain decreases. For VCE vs T6 we see that as T6 increases, VCE generally decreases. Comparing these graphs to the graphs from the previous task, we see that the same trends occur. 
 
