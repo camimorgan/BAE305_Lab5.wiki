@@ -58,7 +58,12 @@ Task: Different brightnesses and currents of LED with a transistor
 
 Assembly: We built the third circuit in the laboratory manual (Figure 5 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, a transistor and a 1kΩ resistor, just like circuit 2. This circuit is different from circuit 2 since we removed the switch and added a 1kΩ potentiometer. One end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
-Tests: We used the voltage values to calculate t
+Tests: First, we turned the potentiometer to make the LED as dim as we could get it to be without it turning off completely. We took the Dim LED measurements in the left column of Table 4 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Bright LED measurements on the right column of Table 4 in the Results section. This was obtained by turning the potentiometer to make the LED as bright as we could get it to be. Finally, we found two different midpoints between the Bright and Dim LED points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 4 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in 
+
+
+
+We used the voltage values to calculate the currents through the various components within the circuit.
+
 
 Task: Different speeds and currents of motor with transistor
 
