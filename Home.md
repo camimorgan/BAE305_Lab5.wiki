@@ -36,9 +36,9 @@ The purpose of this lab is to learn about diodes and transistors. To do this, we
 
 Task: LED directly connected to a switch
 
-Assembly: We built the first circuit in the laboratory manual (Figure 3 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch.
+Assembly: We built the first circuit in the laboratory manual (Figure 3 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch. Test Point 1 is connected to 5V and Test Point 4 is connected to ground.
 
-Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 within the Results section. We measured the voltages at each test point within the circuit. We also calculated the Voltage Across Values from the measured voltages with respect to ground. These values are recorded in Table 2 within the Results section. 
+Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 within the Results section. We measured the voltages at each test point with respect to ground within the circuit. We also calculated the Voltage Across Values from the voltage values we just measured. These values are recorded in Table 2 within the Results section. 
 
 ![IMG_1](https://github.com/user-attachments/assets/4dd3d6ff-0aa6-426c-9fb8-0fb92570d914)
 
@@ -50,15 +50,15 @@ _Figure 2. Measuring the voltages at each test point of circuit 1 with the LED c
 
 Task: LED driven by a transistor
 
-Assembly: We built the second circuit in the laboratory manual (Figure 4 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch just like circuit 1, and in addition also includes a transistor and a 1kΩ resistor.
+Assembly: We built the second circuit in the laboratory manual (Figure 4 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch just like circuit 1, and in addition also includes a transistor and a 1kΩ resistor. Test Point 7 is connected to the 5VDC output, Test Point 1 is connected to the main output, and Test Point 4 is connected to ground.
 
-Tests:
+Tests: We followed a similar procedure as the task above. We measured the voltages at each test point with respect to ground within the circuit, then used those values to calculate the voltages across values for each component. We also calculated the current through the LED with the switch on and off. These results are recorded in Table 3 within the Results section.
 
 Task: Different brightnesses and currents of LED with a transistor
 
-Assembly: 
+Assembly: We built the third circuit in the laboratory manual (Figure 5 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, a transistor and a 1kΩ resistor, just like circuit 2. This circuit is different from circuit 2 since we removed the switch and added a 1kΩ potentiometer. One end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
-Tests:
+Tests: We used the voltage values to calculate t
 
 Task: Different speeds and currents of motor with transistor
 
