@@ -34,19 +34,19 @@ The purpose of this lab is to learn about diodes and transistors. To do this, we
 
 # Methods
 
-Task: LED directly connected to a switch
+Task 1: LED directly connected to a switch
 
 Assembly: We built the first circuit in the laboratory manual (Figure 3 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch. Test Point 1 is connected to 5V and Test Point 4 is connected to ground.
 
 Tests: We first measured the resistors to be used in our circuits and recorded their resistance values in Table 1 within the Results section. We measured the voltages at each test point with respect to ground within the circuit. We also calculated the Voltage Across Values from the voltage values we just measured. These values are recorded in Table 2 within the Results section. 
 
-Task: LED driven by a transistor
+Task 2: LED driven by a transistor
 
 Assembly: We built the second circuit in the laboratory manual (Figure 4 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, and a switch just like circuit 1, and in addition also includes a transistor and a 1kΩ resistor. Test Point 7 is connected to the 5VDC output, Test Point 1 is connected to the main output, and Test Point 4 is connected to ground.
 
 Tests: We followed a similar procedure as the task above. We measured the voltages at each test point with respect to ground within the circuit, then used those values to calculate the voltages across values for each component. We also calculated the current through the LED with the switch on and off. These results are recorded in Table 3 within the Results section.
 
-Task: Different brightnesses and currents of LED with a transistor
+Task 3: Different brightnesses and currents of LED with a transistor
 
 Assembly: We built the third circuit in the laboratory manual (Figure 5 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, a transistor and a 1kΩ resistor, just like circuit 2. This circuit is different from circuit 2 since we removed the switch and added a 1kΩ potentiometer. One end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
@@ -59,7 +59,7 @@ put picture of circuit 3 in here (or results??)
 
 
 
-Task: Different speeds and currents of motor with transistor
+Task 4: Different speeds and currents of motor with transistor
 
 Assembly: We built the fourth circuit in the laboratory manual (Figure 6 in the lab manual). This circuit includes a 2.2Ω resistor, a 1kΩ resistor, a motor, a diode, a transistor and a 1kΩ potentiometer. Similar to the last circuit we made (circuit 3), one end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
@@ -86,7 +86,7 @@ Nominal Resistor Values | Actual Resistor Values
 
 _Figure 1. Measuring resistance values of our resistors using a Digital Multimeter_
 
-Task: LED directly connected to a switch
+Task 1: LED directly connected to a switch
 
 **Table 2. Measurements for LED Directly Connected to Switch**
 
@@ -110,7 +110,7 @@ _Figure 2. Measuring the voltages at each test point of circuit 1 with the LED c
 
 In our circuits, T1 is the voltage source, and T4 is at ground so its voltage is zero. Also, after comparing with other groups in our lab, we realized that different color LEDs have slightly different resistances, and therefore slightly different voltage drops. In this lab we used a yellow LED.
 
-Task: LED driven by a transistor
+Task 2: LED driven by a transistor
 
 ![IMG_3](https://github.com/user-attachments/assets/44e3ae5d-f633-4cc7-a4eb-a46ae0a37dd2)
 _Figure 3. description_
@@ -137,7 +137,7 @@ R2 (IB) | 4.26mA | 0mA
 
 We noted that the voltage drop across the transistor (V<sub>CE</sub>) is 0.015V when the LED is on, which is when the switch is on. 
 
-Task: Different brightnesses and currents of LED with a transistor
+Task 3: Different brightnesses and currents of LED with a transistor
 
 **Table 4. Controlling LED Current and using Transistor**
 
@@ -179,7 +179,7 @@ _Figure number._
 
 In this part, we had trouble with the potentiometer as we changed the current. Our circuit seemed finnicky because when we would get the LED to a certain brightness, sometimes the brightness would go in and out, and if any of the wires or components were touched or moved, the LED brightness would also change. This is probably why we don't get a clear trend for some of our measurements as we changed the brightness from low to high. However, there is still somewhat of a trend that we could see in these graphs if you look at what the majority of the points are doing. In the IB vs T6 graph, 3 out of 4 of the points show that as T6 increases, so does IB. In the IC vs T6 graph, the same is true. As T6 increases, so does IC. In the gain vs T6 graph, it shows that generally as T6 increases gain decreases. Lastly, for VCE vs T6, it generally shows that as T6 increases gain decreases.
 
-Task: Different speeds and currents of motor with transistor
+Task 4: Different speeds and currents of motor with transistor
 
 ![IMG_4907](https://github.com/user-attachments/assets/d713909c-8b40-442d-a76f-ab60cdf131bf)
 
