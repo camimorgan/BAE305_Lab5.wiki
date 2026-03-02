@@ -74,6 +74,10 @@ Tests: This task is designed to gather very similar data to the data from the pr
 
 # Results
 
+![IMG_1](https://github.com/user-attachments/assets/4dd3d6ff-0aa6-426c-9fb8-0fb92570d914)
+
+_Figure 1. Measuring resistance values of our resistors using a Digital Multimeter_
+
 **Table 1. Real Values of Our Resistors**
 
 Nominal Resistor Values | Actual Resistor Values
@@ -82,11 +86,11 @@ Nominal Resistor Values | Actual Resistor Values
 1kΩ | 0.982kΩ
 2.2Ω | 2.4Ω
 
-![IMG_1](https://github.com/user-attachments/assets/4dd3d6ff-0aa6-426c-9fb8-0fb92570d914)
-
-_Figure 1. Measuring resistance values of our resistors using a Digital Multimeter_
-
 Task 1: LED directly connected to a switch
+
+![IMG_2](https://github.com/user-attachments/assets/ec9fce50-a601-4df3-a170-ceee3dbdb7c3)
+
+_Figure 2. Measuring the voltages at each test point of circuit 1 with the LED connected directly to a switch_
 
 **Table 2. Measurements for LED Directly Connected to Switch**
 
@@ -103,10 +107,6 @@ S1 | 0V | 5.103V
   |   |  
   | Current Through (Switch On) | Current Through (Switch Off)
 LED1 | 7.28mA | 0.454mA
-
-![IMG_2](https://github.com/user-attachments/assets/ec9fce50-a601-4df3-a170-ceee3dbdb7c3)
-
-_Figure 2. Measuring the voltages at each test point of circuit 1 with the LED connected directly to a switch_
 
 In our circuits, T1 is the voltage source, and T4 is at ground so its voltage is zero. Also, after comparing with other groups in our lab, we realized that different color LEDs have slightly different resistances, and therefore slightly different voltage drops. In this lab we used a yellow LED.
 
@@ -139,6 +139,10 @@ We noted that the voltage drop across the transistor (V<sub>CE</sub>) is 0.015V 
 
 Task 3: Different brightnesses and currents of LED with a transistor
 
+![IMG_4](https://github.com/user-attachments/assets/9626ba84-cbdb-44be-8fad-39db9d8e841d)
+
+_Figure 4. description_
+
 **Table 4. Controlling LED Current and using Transistor**
 
 Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED)
@@ -163,19 +167,19 @@ The following four graphs depict the relationships of IB, IC, Gain, and VCE vs t
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/dc282375-0c01-45dd-8532-fc7397172e12" />
 
-_Figure number._
+_Figure 5. description_
 
 <img width="722" height="441" alt="image" src="https://github.com/user-attachments/assets/1efc5897-8c35-45fc-bfe2-f61671b999c0" />
 
-_Figure number._
+_Figure 6. description_
 
 <img width="723" height="435" alt="image" src="https://github.com/user-attachments/assets/a15ef7eb-bbdf-447e-a143-d2d7f7606a77" />
 
-_Figure number._
+_Figure 7. description_
 
 <img width="721" height="437" alt="image" src="https://github.com/user-attachments/assets/ba0fdc43-0b96-40f1-9bce-5957b75338bc" />
 
-_Figure number._
+_Figure 8. description_
 
 In this part, we had trouble with the potentiometer as we changed the current. Our circuit seemed finnicky because when we would get the LED to a certain brightness, sometimes the brightness would go in and out, and if any of the wires or components were touched or moved, the LED brightness would also change. This is probably why we don't get a clear trend for some of our measurements as we changed the brightness from low to high. However, there is still somewhat of a trend that we could see in these graphs if you look at what the majority of the points are doing. In the IB vs T6 graph, 3 out of 4 of the points show that as T6 increases, so does IB. In the IC vs T6 graph, the same is true. As T6 increases, so does IC. In the gain vs T6 graph, it shows that generally as T6 increases gain decreases. Lastly, for VCE vs T6, it generally shows that as T6 increases gain decreases.
 
