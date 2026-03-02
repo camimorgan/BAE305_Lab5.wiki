@@ -8,7 +8,7 @@ Submitted March 2, 2026
 
 # Introduction
 
-The purpose of this lab is to learn about diodes and transistors. To do this, we controlled the current running through an LED and a motor using a bipolar junction transistor (BJT) and a switch. We compared the results after putting the BJT into different operating modes. We built numerous different circuits to 
+The purpose of this lab is to learn about diodes and transistors. To do this, we controlled the current running through an LED and a motor using a bipolar junction transistor (BJT) and a switch. We compared the results after putting the BJT into different operating modes. We built numerous different circuits to _____________
 
 # Materials
 
@@ -58,18 +58,27 @@ Task: Different brightnesses and currents of LED with a transistor
 
 Assembly: We built the third circuit in the laboratory manual (Figure 5 in the lab manual). This circuit includes a 270Ω resistor, a yellow LED, a transistor and a 1kΩ resistor, just like circuit 2. This circuit is different from circuit 2 since we removed the switch and added a 1kΩ potentiometer. One end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
-Tests: First, we turned the potentiometer to make the LED as dim as we could get it to be without it turning off completely. We took the Dim LED measurements in the left column of Table 4 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Bright LED measurements on the right column of Table 4 in the Results section. This was obtained by turning the potentiometer to make the LED as bright as we could get it to be. Finally, we found two different midpoints between the Bright and Dim LED points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 4 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in 
+Tests: First, we turned the potentiometer to make the LED as dim as we could get it to be without it turning off completely. We took the Dim LED measurements in the left column of Table 4 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. Then, we repeated this process with the Bright LED measurements on the right column of Table 4 in the Results section. This was obtained by turning the potentiometer to make the LED as bright as we could get it to be. Finally, we found two different midpoints between the Bright and Dim LED points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 4 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in ________
+
+put picture of circuit 3 in here (or results??)
 
 
 
-We used the voltage values to calculate the currents through the various components within the circuit.
+
 
 
 Task: Different speeds and currents of motor with transistor
 
-Assembly: 
+Assembly: We built the fourth circuit in the laboratory manual (Figure 6 in the lab manual). This circuit includes a 2.2Ω resistor, a 1kΩ resistor, a motor, a diode, a transistor and a 1kΩ potentiometer. Similar to the last circuit we made (circuit 3), one end of the potentiometer and Test Point 1 are connected to 5V, and the other end of the potentiometer and Test Point 4 are both connected to ground.
 
-Tests:
+Tests: This task is designed to gather very similar data to the data from the previous task. Instead of changing the brightness of an LED, however, we changed the speed of a motor. We first we turned the potentiometer to make the motor go as fast as we could get it to go. We took the Fast Motor measurements in the right column of Table 5 in the Results section, completing the same process from the previous tasks of measuring the voltages at each Test Point with respect to ground, calculating the voltage across each component, and calculating the current through each component. 
+
+
+
+Then, we repeated this process with the Bright LED measurements on the right column of Table 4 in the Results section. This was obtained by turning the potentiometer to make the LED as bright as we could get it to be. Finally, we found two different midpoints between the Bright and Dim LED points by turning the potentiometer again. We measured and calculated the same values, and those are recorded in the middle two columns of Table 4 in the Results section. We then graphed 4 different graphs, which display IB, IC, Gain, and VCE vs. VT6. These graphs can be found in ________
+
+
+
 
 # Results
 
